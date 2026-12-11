@@ -201,3 +201,235 @@ h1 em{
     font-size: 14px;
     color: #e0efde;
 }
+
+.indicadores{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.indicadores div{
+    background: #edf5ea;
+    border-radius: 10px;
+    padding: 10px;
+    color: var(--suave);
+    font-size: 13px;
+}
+
+.indicadores strong{
+    display: block;
+    font-size: 21px;
+    color: var(--verde);
+}
+
+.agenda{
+    border: 1px solid var(--linha);
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.agenda h2{
+    font-size: 16px;
+    letter-spacing: -.025em;
+}
+
+.consulta{
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid var(--linha);
+    margin-top: 9px;
+    padding-top: 9px;
+    font-size: 13px;
+}
+
+.consulta small{
+    display: block;
+    color: var(--suave);
+}
+
+.tipo{
+    background: #e9f4e5;
+    padding: 4px 8px;
+    border-radius: 20px;
+}
+
+/* Cartões de recursos */
+
+.faixa{
+    background: #eaf2e8;
+    padding: 55px 0 60px;
+}
+
+.faixa h2,
+.demo h2 {
+    font-size: clamp(31px, 4.vw, 51px);
+    letter-spacing: -0.6em;
+    line-height: 1.02;
+}
+
+.cartoes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.cartoes article{
+    background: #f9fbf7;
+    border: 1px solid var(--linha);
+    border-radius: 16px;
+    padding: 23px;
+}
+
+.cartoes h3{
+    margin-top: 13px;
+    font-size: 21px;
+}
+
+.cartoes p,
+.demo p:not(.rotulo){
+    margin-bottom: 0;
+    line-height: 1.55;
+    color: var(--suave);
+}
+
+.icone{
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    background: var(--lima);
+    border-radius: 12px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* demontração e rodapé */
+
+.demo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+    margin: 45px 0;
+    background: #103a30;
+    color: white;
+    padding: 32px;
+    border-radius: 18px;
+}
+
+.demo .rotulo{
+    color: var(--lima);
+}
+
+.demo .botao{
+    background: var(--lima);
+    color: var(--verde);
+
+}
+
+.demo .botao:hover{
+    background: white;
+}
+
+.rodape{
+    border-top: 1px solid var(--linha);
+    padding-block: 23px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    color: var(--suave);
+}
+
+
+/* Responsivo */
+
+@media(max-widht: 830px){
+    .hero{
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding-block:45px ;
+    }
+
+    .painel{
+        max-width: 580px;
+    }
+
+    .topo nav{
+        gap: 14px;
+    }
+
+    .cartoes{
+        grid-template-columns: 1fr;
+    }
+
+    .demo{
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width:520px) {
+    .wrap{
+        width: calc(100% -30px);
+    }
+
+    .topo{
+        flex-wrap: wrap;
+        padding: 12px 0;
+        gap: 12px
+    }
+
+    .topo nav{
+        order: 3;
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .hero{
+        padding-top: 35px;
+    }
+
+    .painel-corpo{
+        padding: 11px;
+    }
+
+    .rodape{
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+.faixa h2,
+.demo h2{
+    position: static;
+    display: block;
+    margin: 0;
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    transform: none;
+    animation: none;
+}
+
+.demo h2{
+    color: #ffffff;
+}
+
+.demo p:not(.rotulo){
+    color: #e0eedf;
+}
+
+.cartoes img.icone{
+    display: block;
+    width: 44px;
+    height: 44px;
+    padding: 8px;
+    object-fit: contain;
+    background-color: #154b3c;
+    border-radius: 12px;
+}
